@@ -1,0 +1,398 @@
+/* ==========================================
+   Google Font
+========================================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================================
+   Global
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+    overflow-x:hidden;
+
+    background:#0f172a;
+
+    background-image:
+    radial-gradient(circle at top left,#2563eb 0%,transparent 35%),
+    radial-gradient(circle at bottom right,#7c3aed 0%,transparent 35%);
+
+}
+
+/* ==========================================
+   Animated Glow
+========================================== */
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    width:420px;
+    height:420px;
+
+    background:#2563eb;
+
+    border-radius:50%;
+
+    filter:blur(170px);
+
+    top:-120px;
+    left:-120px;
+
+    opacity:.28;
+
+    z-index:-1;
+
+}
+
+body::after{
+
+    content:"";
+
+    position:fixed;
+
+    width:420px;
+    height:420px;
+
+    background:#9333ea;
+
+    border-radius:50%;
+
+    filter:blur(170px);
+
+    bottom:-120px;
+    right:-120px;
+
+    opacity:.28;
+
+    z-index:-1;
+
+}
+
+/* ==========================================
+   Container
+========================================== */
+
+.container{
+
+    max-width:900px;
+
+}
+
+/* ==========================================
+   Glass Card
+========================================== */
+
+.card{
+
+    background:rgba(17,24,39,.82);
+
+    backdrop-filter:blur(22px);
+
+    -webkit-backdrop-filter:blur(22px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:28px;
+
+    box-shadow:
+    0 0 35px rgba(37,99,235,.15),
+    0 20px 60px rgba(0,0,0,.45);
+
+    color:white;
+
+    animation:fadeIn .8s ease;
+
+}
+
+/* ==========================================
+   Heading
+========================================== */
+
+h1{
+
+    color:white;
+
+    font-size:3rem;
+
+    font-weight:700;
+
+}
+
+p{
+
+    color:#cbd5e1;
+
+    font-size:17px;
+
+}
+
+.text-secondary{
+
+    color:#94a3b8 !important;
+
+}
+
+/* ==========================================
+   Textarea
+========================================== */
+
+.form-control{
+
+    background:#1e293b !important;
+
+    color:white !important;
+
+    border:1px solid #334155 !important;
+
+    border-radius:18px !important;
+
+    resize:none;
+
+    padding:22px !important;
+
+    font-size:17px !important;
+
+    transition:.3s;
+
+}
+
+.form-control:focus{
+
+    background:#1e293b !important;
+
+    color:white !important;
+
+    border-color:#3b82f6 !important;
+
+    box-shadow:0 0 20px rgba(59,130,246,.35) !important;
+
+}
+
+/* Placeholder */
+
+.form-control::placeholder{
+
+    color:#cbd5e1 !important;
+
+    opacity:1 !important;
+
+}
+
+.form-control::-webkit-input-placeholder{
+
+    color:#cbd5e1 !important;
+
+}
+
+.form-control::-moz-placeholder{
+
+    color:#cbd5e1 !important;
+
+    opacity:1;
+
+}
+
+.form-control:-ms-input-placeholder{
+
+    color:#cbd5e1 !important;
+
+}
+
+/* ==========================================
+   Button
+========================================== */
+
+.btn-primary{
+
+    background:linear-gradient(90deg,#2563eb,#7c3aed);
+
+    border:none;
+
+}
+
+.btn{
+
+    border-radius:15px;
+
+    padding:14px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 25px rgba(37,99,235,.45);
+
+}
+
+/* ==========================================
+   Alerts
+========================================== */
+
+.alert{
+
+    border:none;
+
+    border-radius:18px;
+
+    color:white;
+
+    animation:fadeIn .5s ease;
+
+}
+
+.alert-success{
+
+    background:#166534;
+
+}
+
+.alert-danger{
+
+    background:#991b1b;
+
+}
+
+/* ==========================================
+   Progress
+========================================== */
+
+.progress{
+
+    height:28px;
+
+    background:#1e293b;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+.progress-bar{
+
+    background:linear-gradient(90deg,#2563eb,#7c3aed);
+
+    font-weight:600;
+
+    font-size:14px;
+
+}
+
+/* ==========================================
+   Footer
+========================================== */
+
+.footer{
+
+    margin-top:35px;
+
+    text-align:center;
+
+}
+
+.footer p{
+
+    color:#cbd5e1;
+
+}
+
+.footer small{
+
+    color:#94a3b8;
+
+}
+
+/* ==========================================
+   Divider
+========================================== */
+
+hr{
+
+    border-color:rgba(255,255,255,.08);
+
+}
+
+/* ==========================================
+   Fade Animation
+========================================== */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media(max-width:768px){
+
+    body{
+
+        padding:20px;
+
+        align-items:flex-start;
+
+    }
+
+    h1{
+
+        font-size:2.2rem;
+
+    }
+
+    .card{
+
+        padding:25px !important;
+
+    }
+
+    .form-control{
+
+        font-size:16px !important;
+
+    }
+
+}
