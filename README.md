@@ -187,3 +187,26 @@ This project is licensed under the **MIT License**.
 ## ⭐ Support
 
 If you found this project useful, consider giving it a ⭐ on GitHub!
+
+---
+
+## 📦 Trained Model
+
+The trained BERT model is not included in this repository because it exceeds GitHub's file size limit.
+
+### Download the trained model
+
+📥 Google Drive:
+https://drive.google.com/file/d/1dsdED9v3vOzVnRYOvNDT_JdLSLU0oB5u/view?usp=sharing
+
+After downloading, extract the ZIP file and place the `bert_fake_news_model` folder inside:
+
+```text
+models/
+```
+
+Then run:
+
+```bash
+python app.py
+```
